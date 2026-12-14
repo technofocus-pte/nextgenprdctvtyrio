@@ -1,0 +1,25 @@
+StudentID,ExamSession,CourseCode,CourseName,ExamDate,StartTime,EndTime,Venue,SeatNumber
+STU001,Winter 2027,CS401,Machine Learning,2027-01-12,09:00,12:00,Exam Hall A,A-014
+STU001,Winter 2027,CS420,Computer Networks,2027-01-15,14:00,17:00,Exam Hall B,B-031
+STU001,Winter 2027,CS430,Web Engineering,2027-01-19,09:00,11:00,Science Block 2.01,S-008
+STU002,Winter 2027,EC301,Macroeconomic Policy,2027-01-11,09:00,12:00,Exam Hall A,A-102
+STU002,Winter 2027,EC305,Econometrics I,2027-01-14,14:00,17:00,Exam Hall C,C-045
+STU002,Winter 2027,EC310,Public Finance,2027-01-20,09:00,11:00,Exam Hall A,A-077
+STU003,Winter 2027,ME401,Heat Transfer,2027-01-13,09:00,12:00,Engineering Block E1.10,E-021
+STU003,Winter 2027,ME405,Control Systems,2027-01-16,09:00,12:00,Engineering Block E1.10,E-019
+STU003,Winter 2027,ME410,Manufacturing Processes,2027-01-21,14:00,17:00,Exam Hall B,B-064
+STU004,Winter 2027,NU101,Anatomy and Physiology I,2027-01-12,14:00,17:00,Health Sciences H0.05,H-033
+STU004,Winter 2027,NU105,Foundations of Nursing,2027-01-18,09:00,11:00,Health Sciences H0.05,H-012
+STU005,Winter 2027,BU420,International Business,2027-01-11,14:00,17:00,Exam Hall C,C-110
+STU005,Winter 2027,BU425,Entrepreneurship,2027-01-19,14:00,16:00,Exam Hall A,A-151
+STU007,Winter 2027,DS301,Machine Learning Foundations,2027-01-12,09:00,12:00,Exam Hall A,A-058
+STU007,Winter 2027,DS305,Database Systems,2027-01-15,09:00,12:00,Exam Hall B,B-022
+STU007,Winter 2027,DS310,Data Visualization,2027-01-22,14:00,16:00,Science Block 2.01,S-041
+STU008,Winter 2027,PS401,Clinical Psychology,2027-01-13,14:00,17:00,Exam Hall C,C-087
+STU008,Winter 2027,PS405,Psychometrics,2027-01-20,09:00,12:00,Exam Hall C,C-090
+STU009,Winter 2027,AI501,Deep Learning,2027-01-14,09:00,12:00,Science Block 3.04,S-005
+STU009,Winter 2027,AI505,Natural Language Processing,2027-01-21,09:00,12:00,Science Block 3.04,S-006
+STU010,Winter 2027,AR101,Design Studio I,2027-01-16,14:00,17:00,Architecture Studio AS1,AS-017
+STU010,Winter 2027,AR105,History of Architecture,2027-01-22,09:00,11:00,Exam Hall B,B-118
+STU012,Winter 2027,CS450,Capstone Project Defense,2027-01-18,10:00,11:00,Science Block 1.12,S-002
+STU012,Winter 2027,CS455,Information Security,2027-01-20,14:00,17:00,Exam Hall A,A-033

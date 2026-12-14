@@ -1,0 +1,13 @@
+StudentID,FirstName,LastName,Email,Program,YearOfStudy,CurrentSemester,EnrolmentStatus,TuitionFeeUSD,AmountPaidUSD,FeeBalanceUSD,FeeDueDate,ScholarshipHolder
+STU001,Aarav,Mehta,aarav.mehta@students.caldova.edu,B.Sc. Computer Science,3,Fall 2026,Active,9800,9800,0,2026-09-15,No
+STU002,Sofia,Martinez,sofia.martinez@students.caldova.edu,B.A. Economics,2,Fall 2026,Active,9200,9200,0,2026-09-15,Yes
+STU003,Liam,Okafor,liam.okafor@students.caldova.edu,B.Eng. Mechanical Engineering,3,Fall 2026,Active,11400,10200,1200,2027-01-15,No
+STU004,Mei,Chen,mei.chen@students.caldova.edu,B.Sc. Nursing,1,Fall 2026,Active,10500,10500,0,2026-09-15,Yes
+STU005,Noah,Fischer,noah.fischer@students.caldova.edu,BBA Business Administration,4,Fall 2026,Active,9800,9800,0,2026-09-15,No
+STU006,Amara,Nwosu,amara.nwosu@students.caldova.edu,B.Sc. Biotechnology,2,Fall 2026,On Hold,10800,4800,6000,2026-11-15,No
+STU007,Ethan,Walker,ethan.walker@students.caldova.edu,B.Sc. Data Science,2,Fall 2026,Active,10200,7350,2850,2027-01-15,No
+STU008,Isabella,Rossi,isabella.rossi@students.caldova.edu,B.A. Psychology,3,Fall 2026,Active,9200,9200,0,2026-09-15,Yes
+STU009,Kenji,Tanaka,kenji.tanaka@students.caldova.edu,M.Sc. Artificial Intelligence,1,Fall 2026,Active,14600,14600,0,2026-09-15,No
+STU010,Zara,Ahmed,zara.ahmed@students.caldova.edu,B.Arch. Architecture,1,Fall 2026,Active,11900,11900,0,2026-09-15,No
+STU011,Lucas,Moreau,lucas.moreau@students.caldova.edu,BBA Business Administration,2,Fall 2026,Withdrawn,9800,2450,7350,2026-09-15,No
+STU012,Priya,Sharma,priya.sharma@students.caldova.edu,B.Sc. Computer Science,4,Fall 2026,Active,9800,9800,0,2026-09-15,Yes

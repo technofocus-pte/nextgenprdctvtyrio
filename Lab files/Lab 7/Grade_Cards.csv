@@ -1,0 +1,33 @@
+StudentID,Semester,CourseCode,CourseName,Credits,Grade,GradePoints,SemesterGPA,CumulativeGPA,AcademicStanding
+STU001,Spring 2026,CS301,Algorithms,4,A-,3.7,3.56,3.52,Good Standing
+STU001,Spring 2026,CS305,Operating Systems,4,B+,3.3,3.56,3.52,Good Standing
+STU001,Spring 2026,CS310,Databases,3,A,4.0,3.56,3.52,Good Standing
+STU001,Spring 2026,MA301,Discrete Mathematics,3,B+,3.3,3.56,3.52,Good Standing
+STU002,Spring 2026,EC201,Intermediate Microeconomics,4,A,4.0,3.85,3.81,Dean's List
+STU002,Spring 2026,EC205,Statistics for Economics,4,A-,3.7,3.85,3.81,Dean's List
+STU002,Spring 2026,EC210,Economic History,3,A,4.0,3.85,3.81,Dean's List
+STU002,Spring 2026,BU101,Principles of Management,3,A-,3.7,3.85,3.81,Dean's List
+STU003,Spring 2026,ME301,Thermodynamics II,4,B,3.0,2.87,2.94,Good Standing
+STU003,Spring 2026,ME305,Fluid Mechanics,4,B+,3.3,2.87,2.94,Good Standing
+STU003,Spring 2026,ME310,Machine Design,3,B-,2.7,2.87,2.94,Good Standing
+STU003,Spring 2026,MA302,Numerical Methods,3,C+,2.3,2.87,2.94,Good Standing
+STU005,Spring 2026,BU401,Strategic Management,4,B+,3.3,3.45,3.28,Good Standing
+STU005,Spring 2026,BU405,Corporate Finance,4,B,3.0,3.45,3.28,Good Standing
+STU005,Spring 2026,BU410,Marketing Analytics,3,A-,3.7,3.45,3.28,Good Standing
+STU005,Spring 2026,BU415,Business Ethics,3,A,4.0,3.45,3.28,Good Standing
+STU006,Spring 2026,BT201,Cell Biology,4,C,2.0,1.78,1.86,Academic Probation
+STU006,Spring 2026,BT205,Organic Chemistry,4,D,1.0,1.78,1.86,Academic Probation
+STU006,Spring 2026,BT210,Microbiology,3,C+,2.3,1.78,1.86,Academic Probation
+STU006,Spring 2026,MA201,Biostatistics,3,C,2.0,1.78,1.86,Academic Probation
+STU007,Spring 2026,DS201,Data Structures,4,A,4.0,3.59,3.47,Good Standing
+STU007,Spring 2026,DS205,Probability and Statistics,4,B+,3.3,3.59,3.47,Good Standing
+STU007,Spring 2026,DS210,Python for Data Analysis,3,A,4.0,3.59,3.47,Good Standing
+STU007,Spring 2026,MA203,Linear Algebra,3,B,3.0,3.59,3.47,Good Standing
+STU008,Spring 2026,PS301,Cognitive Psychology,4,B+,3.3,3.30,3.31,Good Standing
+STU008,Spring 2026,PS305,Research Methods,4,B,3.0,3.30,3.31,Good Standing
+STU008,Spring 2026,PS310,Social Psychology,3,A-,3.7,3.30,3.31,Good Standing
+STU008,Spring 2026,PS315,Developmental Psychology,3,B+,3.3,3.30,3.31,Good Standing
+STU012,Spring 2026,CS401,Machine Learning,4,A,4.0,3.94,3.88,Dean's List
+STU012,Spring 2026,CS405,Distributed Systems,4,A,4.0,3.94,3.88,Dean's List
+STU012,Spring 2026,CS410,Software Engineering Project,3,A-,3.7,3.94,3.88,Dean's List
+STU012,Spring 2026,CS415,Cloud Computing,3,A,4.0,3.94,3.88,Dean's List
