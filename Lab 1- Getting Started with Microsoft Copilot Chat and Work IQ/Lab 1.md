@@ -1,4 +1,4 @@
-# Lab 1- Getting Started with Microsoft Copilot Chat and Work IQ
+# Lab 1- Get Started with Microsoft Copilot Chat and Work IQ
 
 Lab Duration: 20 minutes
 
