@@ -1,25 +1,30 @@
-Slot Identifier,Appointment Date and Time,Clinician Name,Clinic Location,Medical Specialty,Doctor Booking Status,Patient ID,Patient Name,Date Of Birth,Reason For Visit,Status
-APT1001,2026-11-23 08:30,Jordan Lee,Northstar Main Hospital - Outpatient Wing,Physiotherapy,Available,,,,,
-APT1002,2026-11-23 11:30,Dr. Aisha Rahman,Northstar Riverside Clinic,Cardiology,Available,,,,,
-APT1003,2026-11-23 15:30,Dr. Priya Nair,Northstar Eastgate Clinic,Dermatology,Available,,,,,
-APT1004,2026-11-24 09:30,Dr. Marcus Webb,Northstar Main Hospital - Outpatient Wing,Orthopaedics,Booked,,,,,
-APT1005,2026-11-24 13:00,Dr. Sarah Collins,Northstar Riverside Clinic,General Practice,Available,,,,,
-APT1006,2026-11-24 16:00,Amelia Brooks,Northstar Main Hospital - Outpatient Wing,Physiotherapy,Available,,,,,
-APT1007,2026-11-25 10:00,Dr. Daniel Okafor,Northstar Riverside Clinic,Cardiology,Available,,,,,
-APT1008,2026-11-25 14:30,Dr. Lucas Meyer,Northstar Eastgate Clinic,Dermatology,Booked,,,,,
-APT1009,2026-11-25 08:30,Dr. Elena Rossi,Northstar Main Hospital - Outpatient Wing,Orthopaedics,Available,,,,,
-APT1010,2026-11-26 11:30,Dr. Tom Hughes,Northstar Riverside Clinic,General Practice,Available,,,,,
-APT1011,2026-11-26 15:30,Jordan Lee,Northstar Main Hospital - Outpatient Wing,Physiotherapy,Booked,,,,,
-APT1012,2026-11-26 09:30,Dr. Aisha Rahman,Northstar Riverside Clinic,Cardiology,Available,,,,,
-APT1013,2026-11-27 13:00,Dr. Priya Nair,Northstar Eastgate Clinic,Dermatology,Available,,,,,
-APT1014,2026-11-27 16:00,Dr. Marcus Webb,Northstar Main Hospital - Outpatient Wing,Orthopaedics,Available,,,,,
-APT1015,2026-11-27 10:00,Dr. Sarah Collins,Northstar Riverside Clinic,General Practice,Available,,,,,
-APT1016,2026-11-30 14:30,Amelia Brooks,Northstar Main Hospital - Outpatient Wing,Physiotherapy,Available,,,,,
-APT1017,2026-11-30 08:30,Dr. Daniel Okafor,Northstar Riverside Clinic,Cardiology,Booked,,,,,
-APT1018,2026-11-30 11:30,Dr. Lucas Meyer,Northstar Eastgate Clinic,Dermatology,Available,,,,,
-APT1019,2026-12-01 15:30,Dr. Elena Rossi,Northstar Main Hospital - Outpatient Wing,Orthopaedics,Available,,,,,
-APT1020,2026-12-01 09:30,Dr. Tom Hughes,Northstar Riverside Clinic,General Practice,Available,,,,,
-APT1021,2026-12-01 13:00,Jordan Lee,Northstar Main Hospital - Outpatient Wing,Physiotherapy,Booked,,,,,
-APT1022,2026-12-02 16:00,Dr. Aisha Rahman,Northstar Riverside Clinic,Cardiology,Available,,,,,
-APT1023,2026-12-02 10:00,Dr. Priya Nair,Northstar Eastgate Clinic,Dermatology,Available,,,,,
-APT1024,2026-12-02 14:30,Dr. Marcus Webb,Northstar Main Hospital - Outpatient Wing,Orthopaedics,Available,,,,,
+Slot ID,Specialty,Date,Time,Doctor,Location,Booking Status
+APT1001,Cardiology,2027-01-18,09:00,Dr. Aisha Rahman,"Outpatient Centre, Level 2, Clinic B",Available
+APT1002,Cardiology,2027-01-18,11:30,Dr. Aisha Rahman,"Outpatient Centre, Level 2, Clinic B",Booked
+APT1003,Cardiology,2027-01-19,14:00,Dr. Michael Grant,"Outpatient Centre, Level 2, Clinic B",Available
+APT1004,Cardiology,2027-01-21,10:00,Dr. Michael Grant,"Outpatient Centre, Level 2, Clinic B",Available
+APT1005,Cardiology,2027-01-22,15:30,Dr. Aisha Rahman,"Outpatient Centre, Level 2, Clinic B",Booked
+APT1006,Cardiology,2027-01-25,09:30,Dr. Michael Grant,"Outpatient Centre, Level 2, Clinic B",Available
+APT1011,Dermatology,2027-01-18,10:00,Dr. Hannah Lewis,"Outpatient Centre, Level 1, Clinic C",Booked
+APT1012,Dermatology,2027-01-19,09:30,Dr. Hannah Lewis,"Outpatient Centre, Level 1, Clinic C",Available
+APT1013,Dermatology,2027-01-20,13:00,Dr. Omar Siddiqui,"Outpatient Centre, Level 1, Clinic C",Available
+APT1014,Dermatology,2027-01-22,11:00,Dr. Omar Siddiqui,"Outpatient Centre, Level 1, Clinic C",Booked
+APT1015,Dermatology,2027-01-26,14:30,Dr. Hannah Lewis,"Outpatient Centre, Level 1, Clinic C",Available
+APT1016,Dermatology,2027-01-27,10:30,Dr. Omar Siddiqui,"Outpatient Centre, Level 1, Clinic C",Available
+APT1021,Orthopaedics,2027-01-18,08:30,Dr. Daniel Brooks,"Outpatient Centre, Level 1, Clinic A",Booked
+APT1022,Orthopaedics,2027-01-19,10:00,Dr. Daniel Brooks,"Outpatient Centre, Level 1, Clinic A",Booked
+APT1023,Orthopaedics,2027-01-20,11:00,Dr. Sofia Alvarez,"Outpatient Centre, Level 1, Clinic A",Available
+APT1024,Orthopaedics,2027-01-21,14:00,Dr. Daniel Brooks,"Outpatient Centre, Level 1, Clinic A",Available
+APT1025,Orthopaedics,2027-01-23,09:30,Dr. Sofia Alvarez,"Outpatient Centre, Level 1, Clinic A",Available
+APT1026,Orthopaedics,2027-01-25,16:00,Dr. Sofia Alvarez,"Outpatient Centre, Level 1, Clinic A",Booked
+APT1031,General Practice,2027-01-18,08:15,Dr. Laura Bennett,"Outpatient Centre, Ground Floor, Clinic D",Available
+APT1032,General Practice,2027-01-18,16:45,Dr. Laura Bennett,"Outpatient Centre, Ground Floor, Clinic D",Booked
+APT1033,General Practice,2027-01-19,12:00,Dr. Chen Wei,"Outpatient Centre, Ground Floor, Clinic D",Available
+APT1034,General Practice,2027-01-20,18:00,Dr. Chen Wei,"Outpatient Centre, Ground Floor, Clinic D",Available
+APT1035,General Practice,2027-01-23,10:15,Dr. Laura Bennett,"Outpatient Centre, Ground Floor, Clinic D",Available
+APT1036,General Practice,2027-01-26,09:00,Dr. Chen Wei,"Outpatient Centre, Ground Floor, Clinic D",Booked
+APT1041,Physiotherapy,2027-01-18,07:30,Tom Fletcher (Physiotherapist),"Rehabilitation Wing, Ground Floor",Booked
+APT1042,Physiotherapy,2027-01-19,13:30,Tom Fletcher (Physiotherapist),"Rehabilitation Wing, Ground Floor",Booked
+APT1043,Physiotherapy,2027-01-21,16:00,Grace Kim (Physiotherapist),"Rehabilitation Wing, Ground Floor",Booked
+APT1044,Physiotherapy,2027-01-22,08:00,Grace Kim (Physiotherapist),"Rehabilitation Wing, Ground Floor",Booked
+APT1045,Physiotherapy,2027-01-26,11:30,Tom Fletcher (Physiotherapist),"Rehabilitation Wing, Ground Floor",Booked
