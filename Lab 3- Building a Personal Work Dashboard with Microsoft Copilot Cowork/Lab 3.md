@@ -1,4 +1,4 @@
-# Lab 3- Building a Personal Work Dashboard with Microsoft Copilot Cowork
+# Lab 3- Build a personal work dashboard with Microsoft Copilot Cowork
 
 Lab duration: 25 minutes
 
