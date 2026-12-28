@@ -1,4 +1,4 @@
-# Lab 4: Intelligent File Organiser
+# Lab 4: Build an Intelligent File Organiser with Copilot Cowork
 
 ## **Lab objectives**
 
