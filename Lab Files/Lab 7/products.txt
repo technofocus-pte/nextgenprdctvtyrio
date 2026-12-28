@@ -1,0 +1,4 @@
+Caldova product and stock list
+SKU CR-101 Trail Backpack 30L, price $79, stock 14, aisle 4
+SKU CR-205 Insulated Bottle 750ml, price $24, stock 0, restock Monday
+SKU CR-330 Camp Lantern, price $39, stock 52, aisle 7
